@@ -21,14 +21,14 @@
 </br>
 <h2 align="Center">Work: </h2>
 <p align="Center">
-   President at <a href="https://www.facebook.com/NUST.ACM">ACM NUST Student Chapter</a></br>
-   Student Ambassador at <a href="https://docs.microsoft.com/en-us/learn/">Microsoft Learn</a></br>
-   R&D Intern at <a href="https://tukl.seecs.nust.edu.pk/">TUKL-SEECS</a></br>
+   Senior Python Developer at <a href="https://www.turing.com/">Turing</a></br>
+   Former AI Research Engineer at <a href="https://www.curemd.com/">CureMD</a></br>
+   Former R&D Intern at <a href="https://tukl.seecs.nust.edu.pk/">TUKL-SEECS</a></br>
 </p>
 </br>
 <h2 align="Center">About: </h2>
 <p align="Center">
-   A technology enthusiast who is proficient in code and has experience in managing community lead events. I am a final year student pursuing bachelors in Electrical Engineering at the National University of Sciences and Technology in Islamabad, Pakistan. Despite my field focusing mainly on hardware, I take immense interest in software related technologies. I wish to use my knowledge, experience and resources to further improve the local developer community as well as help students on their journey of becoming better developers. All while having fun and growing in the process 🥂
+   A technology enthusiast who is proficient in code and has experience in managing community lead events. I am a graduate from the National University of Sciences and Technology in Islamabad, Pakistan. I take immense interest in the field of Artificial Intelligencem Machine Learning and Deep Learning. I wish to use my knowledge, experience and resources to further improve the local developer community as well as help students on their journey of becoming better developers. All while having fun and growing in the process 🥂
 </p>
 </br>
 <h2 align="Center">Github Profile: </h2>
@@ -53,18 +53,3 @@
     <img src="https://img.shields.io/badge/Blogs-MuizAlvi-black">
   </a>
 </p>
-
-<!--
-**MuizAlvi/MuizAlvi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
